@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-MESSAGE = "Sorry I'm late: my alarm, my bus and my will to arrive all called in sick on the same group chat."
+MESSAGE = "I'm late because my cat sat on my only clean shirt, looked me in the eye, and fell asleep like a tiny manager denying my leave request."
 
 
 def main():
